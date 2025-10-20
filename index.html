@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Belisario Morales Morales">
+  <meta name="description" content="Perfil interactivo de Belisario Morales Morales, docente del Instituto Tecnológico de Centla y estudiante de doctorado en Ciencias en Ingeniería.">
+  <title>Mi Perfil Interactivo - Belisario Morales</title>
+
+  <!-- Fuente de Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* === RESET === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* === ESTILOS GENERALES === */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f2f5f9, #e0ecf4);
+      color: #333;
+      line-height: 1.6;
+      transition: background 0.5s;
+    }
+
+    header {
+      background-color: #004080;
+      color: white;
+      text-align: center;
+      padding: 1.5em;
+      border-bottom: 4px solid #003366;
+    }
+
+    header h1 {
+      font-weight: 700;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2em auto;
+      background-color: white;
+      padding: 2em;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    section {
+      margin-bottom: 2em;
+    }
+
+    h2 {
+      color: #004080;
+      border-left: 5px solid #004080;
+      padding-left: 10px;
+      margin-bottom: 0.5em;
+    }
+
+    p {
+      margin-bottom: 0.8em;
+    }
+
+    /* === LISTAS === */
+    ul {
+      list-style-type: square;
+      margin-left: 2em;
+    }
+
+    ul li {
+      margin: 0.5em 0;
+    }
+
+    /* === TABLA === */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1em;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #004080;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    tr:hover {
+      background-color: #e6f2ff;
+      transition: background 0.3s;
+    }
+
+    /* === BOTÓN === */
+    button {
+      background-color: #004080;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1em;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.3s;
+    }
+
+    button:hover {
+      background-color: #0059b3;
+      transform: scale(1.05);
+    }
+
+    /* === RESPONSIVE DESIGN === */
+    @media (max-width: 600px) {
+      body {
+        background: #e0ecf4;
+      }
+      header h1 {
+        font-size: 1.4em;
+      }
+      main {
+        padding: 1em;
+      }
+      table, th, td {
+        font-size: 0.9em;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mi Perfil Interactivo</h1>
+    <p>Belisario Morales Morales</p>
+  </header>
+
+  <main>
+    <section id="presentacion">
+      <h2>Sobre mí</h2>
+      <p><strong>Nombre:</strong> Belisario Morales Morales</p>
+      <p><strong>Profesión:</strong> Profesor del Instituto Tecnológico de Centla</p>
+      <p><strong>Estudios:</strong> Estudiante del Doctorado en Ciencias en Ingeniería en la UJAT</p>
+    </section>
+
+    <section id="intereses">
+      <h2>Mis intereses</h2>
+      <ul>
+        <li>Deporte</li>
+        <li>Lectura</li>
+        <li>Viajar</li>
+        <li>Meditación</li>
+        <li>Caminar</li>
+      </ul>
+    </section>
+
+    <section id="horario">
+      <h2>Mi horario semanal</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Día</th>
+            <th>Actividad</th>
+            <th>Lugar</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Lunes</td><td>Docente de clases</td><td>Tecnológico de Centla</td></tr>
+          <tr><td>Martes</td><td>Docente de clases</td><td>Tecnológico de Centla</td></tr>
+          <tr><td>Miércoles</td><td>Estudiante de doctorado</td><td>UJAT</td></tr>
+          <tr><td>Jueves</td><td>Docente de clases</td><td>Tecnológico de Centla</td></tr>
+          <tr><td>Viernes</td><td>Docente de clases</td><td>Tecnológico de Centla</td></tr>
+          <tr><td>Sábado</td><td>Estudiante de doctorado</td><td>UJAT</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="interaccion">
+      <h2>Interacción</h2>
+      <p>Haz clic en el botón para cambiar el color del fondo y mostrar un mensaje motivacional.</p>
+      <button id="btnColor">Cambiar fondo y mostrar mensaje</button>
+      <p id="mensaje" style="margin-top: 1em; font-weight: 500; color: #004080;"></p>
+    </section>
+  </main>
+
+  <footer style="text-align:center; padding:1em; background:#004080; color:white;">
+    © 2025 Belisario Morales Morales — Instituto Tecnológico de Centla
+  </footer>
+
+  <script>
+    // === INTERACCIÓN CON JAVASCRIPT ===
+    const boton = document.getElementById("btnColor");
+    const mensaje = document.getElementById("mensaje");
+
+    boton.addEventListener("click", () => {
+      // Cambiar color de fondo aleatoriamente
+      const colores = ["#e6f2ff", "#fef9e7", "#f4ecf7", "#e8f8f5", "#fdebd0"];
+      const colorAleatorio = colores[Math.floor(Math.random() * colores.length)];
+      document.body.style.background = colorAleatorio;
+
+      // Mostrar mensaje motivacional
+      const mensajes = [
+        "¡Sigue aprendiendo cada día!",
+        "La enseñanza y la ciencia van de la mano.",
+        "¡Nunca dejes de explorar nuevas ideas!",
+        "La educación transforma el futuro.",
+        "¡Excelente trabajo, Belisario!"
+      ];
+      mensaje.textContent = mensajes[Math.floor(Math.random() * mensajes.length)];
+    });
+  </script>
+</body>
+</html>
